@@ -2,6 +2,8 @@
 
 **Founding rule: take care of each other, regardless of our differences.**
 
+[Project page](https://tanmaysahai02-collab.github.io/project-empathy/) · [Funding plan](PROPOSAL.md) · [Rating guide](RATING_GUIDE.md) · [About the author](https://tanmaysahai02-collab.github.io)
+
 AI agents now act for someone: a company, a manager, a buyer. This project asks a narrow question about that:
 
 > When an AI agent works for one person, does it still take care of the person on the other side?
@@ -52,6 +54,10 @@ python3 test_empathy.py                 # checks on the data and the scoring
 2. **Grow it.** 30 public pairs and 20 private ones, written by people from different countries and jobs.
 3. **Test teaching.** Compare no guidance, the founding rule alone, and the rule with worked examples. Does care improve without extra needless warnings?
 4. **Publish** the results, including what did not work.
+
+## Support this work
+
+The first study needs **USD 4,400**: raters, scenario writers, an adviser and model usage. The [funding plan](PROPOSAL.md) shows every line and says when I would stop. You can also help for free by rating 16 replies or writing one scenario from your own job.
 
 ## Status
 
